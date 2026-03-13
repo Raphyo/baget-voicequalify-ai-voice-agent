@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoiceQualify AI - AI Voice Agent for Lead Qualification</title>
+    <meta name="description" content="24/7 AI voice agent that qualifies leads using BANT framework. Never miss another lead with intelligent voice automation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <path d="M8 24V8L24 16L8 24Z" fill="#2563EB"/>
+                    <circle cx="16" cy="16" r="14" stroke="#2563EB" stroke-width="2" fill="none"/>
+                </svg>
+                <span>VoiceQualify AI</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#demo">Demo</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+                <!-- Prominent Call Button in Nav -->
+                <a href="tel:+1-555-QUALIFY" class="cta-phone-small">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path d="M22 16.92V19.92C22 20.52 21.52 21.02 20.92 21.02C9.39 21.02 0 11.63 0 0.1C0 -0.5 0.48 -1 1.08 -1H4.08C4.68 -1 5.18 -0.52 5.18 0.08V3.08C5.18 3.68 4.7 4.18 4.1 4.18H2.08C2.62 8.84 6.26 12.48 10.92 13.02V11C10.92 10.4 11.4 9.92 12 9.92H15C15.6 9.92 16.08 10.4 16.08 11V13.02C19.26 12.48 21.74 10.36 22 7.18V5.18C22 4.58 21.52 4.1 20.92 4.1H18.92C18.32 4.1 17.82 3.62 17.82 3.02V0.02C17.82 -0.58 18.3 -1.06 18.9 -1.06H21.9C21.48 -1.06 22 -0.58 22 0.02V16.92Z" fill="currentColor"/>
+                    </svg>
+                    Call Now
+                </a>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Never Miss Another Lead
+                    <span class="gradient-text">with AI Voice Agents</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Our 24/7 AI voice agent qualifies inbound leads using proven BANT methodology, 
+                    scores prospects in real-time, and routes hot leads instantly to your sales team.
+                </p>
+                
+                <!-- Primary CTA with Phone -->
+                <div class="hero-cta">
+                    <div class="cta-buttons">
+                        <a href="tel:+1-555-QUALIFY" class="btn btn-primary cta-phone-hero">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M3.05 7.44L5.56 9.05C6.13 9.36 6.58 9.9 6.8 10.55L7.39 12.09C7.39 12.09 8.89 11.45 10.75 9.59C12.61 7.73 13.25 6.23 13.25 6.23L14.79 6.82C15.44 7.04 15.98 7.49 16.29 8.06L17.9 10.57C18.15 11.03 18.12 11.6 17.82 12.03L16.07 14.22C15.52 14.93 14.68 15.32 13.8 15.27C11.38 15.1 8.15 13.29 5.73 10.87C3.31 8.45 1.5 5.22 1.33 2.8C1.28 1.92 1.67 1.08 2.38 0.53L4.57 -1.22C5 -1.52 5.57 -1.55 6.03 -1.3L8.54 0.31C9.11 0.62 9.56 1.16 9.78 1.81L10.37 3.35C10.37 3.35 8.87 3.99 7.01 5.85C5.15 7.71 4.51 9.21 4.51 9.21L6.05 9.8C6.7 10.02 7.24 10.47 7.55 11.04L9.16 13.55C9.41 14.01 9.38 14.58 9.08 15.01L7.33 17.2C6.78 17.91 5.94 18.3 5.06 18.25C2.64 18.08 -0.59 16.27 -3.01 13.85C-5.43 11.43 -7.24 8.2 -7.41 5.78C-7.46 4.9 -7.07 4.06 -6.36 3.51L-4.17 1.76C-3.74 1.46 -3.17 1.43 -2.71 1.68L-0.2 3.29C0.37 3.6 0.82 4.14 1.04 4.79L1.63 6.33C1.63 6.33 0.13 6.97 -1.73 8.83C-3.59 10.69 -4.23 12.19 -4.23 12.19L-2.69 12.78C-2.04 13 -1.5 13.45 -1.19 14.02L0.42 16.53C0.67 16.99 0.64 17.56 0.34 17.99L-1.41 20.18C-1.96 20.89 -2.8 21.28 -3.68 21.23C-6.1 21.06 -9.33 19.25 -11.75 16.83C-14.17 14.41 -15.98 11.18 -16.15 8.76C-16.2 7.88 -15.81 7.04 -15.1 6.49L-12.91 4.74C-12.48 4.44 -11.91 4.41 -11.45 4.66L-8.94 6.27C-8.37 6.58 -7.92 7.12 -7.7 7.77L-7.11 9.31C-7.11 9.31 -8.61 9.95 -10.47 11.81C-12.33 13.67 -12.97 15.17 -12.97 15.17L-11.43 15.76C-10.78 15.98 -10.24 16.43 -9.93 17L-8.32 19.51C-8.07 19.97 -8.1 20.54 -8.4 20.97L-10.15 23.16C-10.7 23.87 -11.54 24.26 -12.42 24.21C-14.84 24.04 -18.07 22.23 -20.49 19.81C-22.91 17.39 -24.72 14.16 -24.89 11.74C-24.94 10.86 -24.55 10.02 -23.84 9.47L-21.65 7.72C-21.22 7.42 -20.65 7.39 -20.19 7.64L-17.68 9.25C-17.11 9.56 -16.66 10.1 -16.44 10.75L-15.85 12.29C-15.85 12.29 -17.35 12.93 -19.21 14.79C-21.07 16.65 -21.71 18.15 -21.71 18.15L-20.17 18.74C-19.52 18.96 -18.98 19.41 -18.67 19.98L-17.06 22.49C-16.81 22.95 -16.84 23.52 -17.14 23.95L-18.89 26.14C-19.44 26.85 -20.28 27.24 -21.16 27.19C-23.58 27.02 -26.81 25.21 -29.23 22.79C-31.65 20.37 -33.46 17.14 -33.63 14.72C-33.68 13.84 -33.29 13 -32.58 12.45L-30.39 10.7C-29.96 10.4 -29.39 10.37 -28.93 10.62L-26.42 12.23C-25.85 12.54 -25.4 13.08 -25.18 13.73L-24.59 15.27C-24.59 15.27 -26.09 15.91 -27.95 17.77C-29.81 19.63 -30.45 21.13 -30.45 21.13L-28.91 21.72C-28.26 21.94 -27.72 22.39 -27.41 22.96L-25.8 25.47C-25.55 25.93 -25.58 26.5 -25.88 26.93L-27.63 29.12C-28.18 29.83 -29.02 30.22 -29.9 30.17C-32.32 30 -35.55 28.19 -37.97 25.77C-40.39 23.35 -42.2 20.12 -42.37 17.7C-42.42 16.82 -42.03 15.98 -41.32 15.43L-39.13 13.68C-38.7 13.38 -38.13 13.35 -37.67 13.6L-35.16 15.21C-34.59 15.52 -34.14 16.06 -33.92 16.71L-33.33 18.25C-33.33 18.25 -34.83 18.89 -36.69 20.75C-38.55 22.61 -39.19 24.11 -39.19 24.11L-37.65 24.7C-37 24.92 -36.46 25.37 -36.15 25.94L-34.54 28.45C-34.29 28.91 -34.32 29.48 -34.62 29.91L-36.37 32.1C-36.92 32.81 -37.76 33.2 -38.64 33.15C-41.06 32.98 -44.29 31.17 -46.71 28.75C-49.13 26.33 -50.94 23.1 -51.11 20.68C-51.16 19.8 -50.77 18.96 -50.06 18.41L-47.87 16.66C-47.44 16.36 -46.87 16.33 -46.41 16.58L-43.9 18.19C-43.33 18.5 -42.88 19.04 -42.66 19.69L-42.07 21.23C-42.07 21.23 -43.57 21.87 -45.43 23.73C-47.29 25.59 -47.93 27.09 -47.93 27.09L-46.39 27.68C-45.74 27.9 -45.2 28.35 -44.89 28.92L-43.28 31.43C-43.03 31.89 -43.06 32.46 -43.36 32.89L-45.11 35.08C-45.66 35.79 -46.5 36.18 -47.38 36.13C-49.8 35.96 -53.03 34.15 -55.45 31.73" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Call Now: +1-555-QUALIFY
+                        </a>
+                        <button class="btn btn-secondary" onclick="showLeadCapture()">
+                            Get Demo Call
+                        </button>
+                    </div>
+                    <p class="phone-subtitle">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" stroke="#10B981" stroke-width="2"/>
+                            <path d="9 12L11 14L15 10" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Live AI agent available 24/7 • Instant qualification • No waiting
+                    </p>
+                </div>
+
+                <!-- Trust Indicators -->
+                <div class="trust-indicators">
+                    <span>Trusted by 500+ sales teams</span>
+                    <div class="stats-inline">
+                        <span><strong>93%</strong> accuracy</span>
+                        <span><strong>2.3min</strong> avg call</span>
+                        <span><strong>80%</strong> lead reduction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Voice Demo Section -->
+    <section class="voice-demo" id="demo">
+        <div class="container">
+            <div class="section-header">
+                <h2>Experience Our AI Voice Agent Live</h2>
+                <p>Listen to real qualification conversations and see the BANT scoring in action</p>
+            </div>
+            
+            <div class="demo-grid">
+                <!-- Audio Demo Widget -->
+                <div class="demo-card audio-demo">
+                    <div class="demo-header">
+                        <h3>🎧 Sample Qualification Call</h3>
+                        <span class="demo-badge hot">HOT LEAD (Score: 85/100)</span>
+                    </div>
+                    
+                    <div class="audio-player" id="audioDemo">
+                        <div class="audio-controls">
+                            <button class="play-btn" onclick="playAudioDemo()">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M8 5V19L19 12L8 5Z" fill="currentColor"/>
+                                </svg>
+                            </button>
+                            <div class="audio-info">
+                                <div class="audio-title">Sarah from TechCorp - VP Sales</div>
+                                <div class="audio-duration">2:34 • Full BANT qualified</div>
+                            </div>
+                        </div>
+                        
+                        <div class="audio-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="audioProgress"></div>
+                            </div>
+                            <div class="time-display">
+                                <span id="currentTime">0:00</span>
+                                <span id="totalTime">2:34</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Real-time BANT Display -->
+                    <div class="bant-display">
+                        <h4>Real-Time BANT Scoring:</h4>
+                        <div class="bant-grid">
+                            <div class="bant-item" data-bant="budget">
+                                <div class="bant-label">Budget</div>
+                                <div class="bant-status">✅ $2K/month confirmed</div>
+                                <div class="bant-score">+25</div>
+                            </div>
+                            <div class="bant-item" data-bant="authority">
+                                <div class="bant-label">Authority</div>
+                                <div class="bant-status">✅ VP Sales (Decision maker)</div>
+                                <div class="bant-score">+25</div>
+                            </div>
+                            <div class="bant-item" data-bant="need">
+                                <div class="bant-label">Need</div>
+                                <div class="bant-status">✅ 60% missed calls + SDR overload</div>
+                                <div class="bant-score">+25</div>
+                            </div>
+                            <div class="bant-item" data-bant="timeline">
+                                <div class="bant-label">Timeline</div>
+                                <div class="bant-status">✅ Urgent - This month</div>
+                                <div class="bant-score">+25</div>
+                            </div>
+                        </div>
+                        <div class="final-score">
+                            Final Score: <span class="score-number">85/100</span> → 
+                            <span class="outcome hot">Instant Calendar Booking</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Transcript Widget -->
+                <div class="demo-card transcript-demo">
+                    <div class="demo-header">
+                        <h3>📝 Live Conversation Transcript</h3>
+                        <span class="demo-badge">Natural AI Conversation</span>
+                    </div>
+                    
+                    <div class="transcript-container">
+                        <div class="transcript-message ai">
+                            <div class="message-header">
+                                <span class="speaker">Alex (AI Agent)</span>
+                                <span class="timestamp">0:03</span>
+                            </div>
+                            <p>"Hi, this is Alex from VoiceQualify AI. Thanks for calling about our demo! May I have your name and company?"</p>
+                        </div>
+                        
+                        <div class="transcript-message human">
+                            <div class="message-header">
+                                <span class="speaker">Sarah</span>
+                                <span class="timestamp">0:08</span>
+                            </div>
+                            <p>"Hi Alex, I'm Sarah, VP of Sales at TechCorp."</p>
+                        </div>
+                        
+                        <div class="transcript-message ai">
+                            <div class="message-header">
+                                <span class="speaker">Alex (AI Agent)</span>
+                                <span class="timestamp">0:12</span>
+                            </div>
+                            <p>"Great Sarah! To see if we're a good fit, do you have budget allocated for tools like this—around $150 per month to qualify leads automatically?"</p>
+                            <div class="bant-annotation">
+                                <span class="bant-tag budget">BUDGET CHECK</span>
+                            </div>
+                        </div>
+                        
+                        <div class="transcript-message human">
+                            <div class="message-header">
+                                <span class="speaker">Sarah</span>
+                                <span class="timestamp">0:18</span>
+                            </div>
+                            <p>"Yes, absolutely. We have about $2,000 monthly for sales tools."</p>
+                            <div class="scoring-note">
+                                <span class="score-update">+25 Budget Confirmed</span>
+                            </div>
+                        </div>
+                        
+                        <div class="transcript-message ai">
+                            <div class="message-header">
+                                <span class="speaker">Alex (AI Agent)</span>
+                                <span class="timestamp">0:23</span>
+                            </div>
+                            <p>"Perfect. Are you the decision-maker for sales tools, or who else would be involved?"</p>
+                            <div class="bant-annotation">
+                                <span class="bant-tag authority">AUTHORITY CHECK</span>
+                            </div>
+                        </div>
+                        
+                        <div class="transcript-message human">
+                            <div class="message-header">
+                                <span class="speaker">Sarah</span>
+                                <span class="timestamp">0:27</span>
+                            </div>
+                            <p>"I approve all sales tool purchases directly."</p>
+                            <div class="scoring-note">
+                                <span class="score-update">+25 Decision Maker</span>
+                            </div>
+                        </div>
+                        
+                        <div class="show-more-transcript">
+                            <button class="btn-link" onclick="showFullTranscript()">
+                                Show full conversation (2:34) →
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- More Demo Options -->
+            <div class="demo-cta-section">
+                <div class="demo-cta-card">
+                    <h3>Ready to Test Live?</h3>
+                    <p>Call our demo line and experience the AI agent yourself. No commitment required.</p>
+                    <div class="demo-cta-buttons">
+                        <a href="tel:+1-555-QUALIFY" class="btn btn-primary">
+                            📞 Call Demo Line: +1-555-QUALIFY
+                        </a>
+                        <button class="btn btn-secondary" onclick="showLeadCapture()">
+                            Schedule Callback Demo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANT Qualification Process Section -->
+    <section class="bant-process">
+        <div class="container">
+            <div class="section-header">
+                <h2>The BANT Qualification Framework</h2>
+                <p>Our AI uses the proven BANT methodology to identify high-intent prospects in 3-5 minutes</p>
+            </div>
+            
+            <div class="bant-methodology">
+                <div class="bant-overview">
+                    <h3>Why BANT? Because It Works.</h3>
+                    <p>BANT (Budget, Authority, Need, Timeline) is the gold standard for B2B lead qualification, used by 73% of top-performing sales teams. Our AI applies this framework with 93% human-level accuracy.</p>
+                </div>
+                
+                <div class="bant-framework">
+                    <div class="bant-step">
+                        <div class="bant-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2V22M17 5H9.5A3.5 3.5 0 0 0 9.5 12H14A3.5 3.5 0 0 1 14 19H6" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h4>Budget</h4>
+                        <p><strong>Question:</strong> "Do you have budget allocated for lead qualification tools—around $150 per month?"</p>
+                        <div class="qualification-criteria">
+                            <strong>Qualified:</strong> $100+/month budget OR confirmed willingness to invest
+                        </div>
+                        <div class="scoring">Score: +25 points</div>
+                    </div>
+                    
+                    <div class="bant-step">
+                        <div class="bant-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                                <path d="M16 7A4 4 0 1 1 8 7A4 4 0 0 1 16 7Z" stroke="#2563EB" stroke-width="2"/>
+                                <path d="M12 14C16 14 20 16 20 20V22H4V20C4 16 8 14 12 14Z" stroke="#2563EB" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h4>Authority</h4>
+                        <p><strong>Question:</strong> "Are you the decision-maker for sales tools, or who else would be involved?"</p>
+                        <div class="qualification-criteria">
+                            <strong>Qualified:</strong> VP Sales, Head of Sales, Sales Manager, or confirmed influencer
+                        </div>
+                        <div class="scoring">Score: +25 points</div>
+                    </div>
+                    
+                    <div class="bant-step">
+                        <div class="bant-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                                <path d="M9.663 17H4C3 17 2 16 2 15C2 13 4 13 4 11C4 7 8 5 12 5S20 7 20 11C20 13 22 13 22 15C22 16 21 17 20 17H14.337" stroke="#2563EB" stroke-width="2"/>
+                                <path d="M8 21L16 21" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M12 3V5" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h4>Need</h4>
+                        <p><strong>Question:</strong> "What challenges are you facing with inbound leads? Missed calls after hours? SDR overload?"</p>
+                        <div class="qualification-criteria">
+                            <strong>Qualified:</strong> 2+ pain points: missed calls (60% stat), SDR burnout, inconsistent qualification
+                        </div>
+                        <div class="scoring">Score: +25 points</div>
+                    </div>
+                    
+                    <div class="bant-step">
+                        <div class="bant-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="#2563EB" stroke-width="2"/>
+                                <path d="M12 6V12L16 14" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h4>Timeline</h4>
+                        <p><strong>Question:</strong> "When are you looking to implement a solution like this?"</p>
+                        <div class="qualification-criteria">
+                            <strong>Qualified:</strong> Decision or pilot within 30 days ("urgent", "this month/quarter")
+                        </div>
+                        <div class="scoring">Score: +25 points</div>
+                    </div>
+                </div>
+                
+                <!-- Scoring System -->
+                <div class="scoring-system">
+                    <h3>Real-Time Lead Scoring</h3>
+                    <div class="score-ranges">
+                        <div class="score-range hot">
+                            <div class="score-badge">80-100 Points</div>
+                            <div class="score-label">HOT LEAD</div>
+                            <div class="score-action">→ Instant calendar booking + immediate sales handoff</div>
+                        </div>
+                        <div class="score-range warm">
+                            <div class="score-badge">50-79 Points</div>
+                            <div class="score-label">WARM LEAD</div>
+                            <div class="score-action">→ Demo video + email nurture sequence</div>
+                        </div>
+                        <div class="score-range cold">
+                            <div class="score-badge">0-49 Points</div>
+                            <div class="score-label">COLD LEAD</div>
+                            <div class="score-action">→ Polite conclusion + CRM tag for future follow-up</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Statement -->
+    <section class="problem">
+        <div class="container">
+            <div class="problem-content">
+                <div class="problem-text">
+                    <h2>You're Losing <span class="gradient-text">60% of Your Leads</span></h2>
+                    <div class="problem-stats">
+                        <div class="stat">
+                            <div class="stat-number">60%</div>
+                            <div class="stat-label">of inbound calls go unanswered</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">3.4hrs</div>
+                            <div class="stat-label">average response time to web leads</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">73%</div>
+                            <div class="stat-label">of leads never get qualified properly</div>
+                        </div>
+                    </div>
+                    <p>While your competition answers calls 24/7 with AI agents, you're losing qualified prospects to voicemail. Your SDRs are overwhelmed, qualification is inconsistent, and hot leads turn cold waiting for callbacks.</p>
+                </div>
+                <div class="problem-visual">
+                    <div class="missed-calls-animation">
+                        <div class="phone-icon">📱</div>
+                        <div class="missed-indicator">❌ MISSED</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How VoiceQualify AI Works</h2>
+                <p>From inbound call to qualified handoff in under 5 minutes</p>
+            </div>
+            <div class="steps-container">
+                <div class="step" data-step="1">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M22 16.92V19.92C22 20.52 21.52 21.02 20.92 21.02C9.39 21.02 0 11.63 0 0.1C0 -0.5 0.48 -1 1.08 -1H4.08C4.68 -1 5.18 -0.52 5.18 0.08V3.08" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Instant AI Pickup</h3>
+                    <p>Your branded AI agent "Alex" answers every call within 2 rings, 24/7. Natural voice, no robotic delays.</p>
+                </div>
+                <div class="step" data-step="2">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M21 15A2 2 0 0 1 19 17H7L4 20V3A2 2 0 0 1 6 1H19A2 2 0 0 1 21 3V15Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>BANT Qualification</h3>
+                    <p>AI conducts natural 3-5 minute conversations using proven BANT framework. Adapts questions based on responses.</p>
+                </div>
+                <div class="step" data-step="3">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Real-Time Scoring</h3>
+                    <p>Every response scored instantly (0-100). Budget, Authority, Need, Timeline factors weighted for your ICP.</p>
+                </div>
+                <div class="step" data-step="4">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M8 2V22M16 2V22M21 12H3M21 6H3M21 18H3" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Smart Routing</h3>
+                    <p>Hot leads (80+) get instant calendar booking. Warm leads (50-79) enter nurture. Cold leads tagged in CRM.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo CTA -->
+    <div class="demo-cta-floating">
+        <button class="floating-demo-btn" onclick="showLeadCapture()">
+            🎯 Get Your Custom Demo
+        </button>
+    </div>
+
+    <!-- Features Grid -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Sales Teams Choose VoiceQualify AI</h2>
+                <p>Enterprise-grade AI voice technology built for modern sales teams</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M8 14S9.5 16 12 16S16 14 16 14" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M9 9H9.01" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M15 9H15.01" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Natural Conversations</h3>
+                    <p>Advanced LLMs create human-like interactions. Prospects can't tell it's AI. Handles objections and follow-up questions naturally.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z" stroke="#2563EB" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>93% Qualification Accuracy</h3>
+                    <p>BANT-trained AI with machine learning optimization. Consistently identifies high-intent prospects better than junior SDRs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="3" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M12 1V3" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M12 21V23" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M4.22 4.22L5.64 5.64" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M18.36 18.36L19.78 19.78" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M1 12H3" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M21 12H23" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M4.22 19.78L5.64 18.36" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M18.36 5.64L19.78 4.22" stroke="#2563EB" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>24/7 Coverage</h3>
+                    <p>Never miss another lead. AI answers calls instantly, even on weekends and holidays. Your global prospects get immediate attention.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M14 2H6A2 2 0 0 0 4 4V20A2 2 0 0 0 6 22H18A2 2 0 0 0 20 20V8L14 2Z" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M14 2V8H20" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M16 13H8" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M16 17H8" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M10 9H8" stroke="#2563EB" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Full Call Transcripts</h3>
+                    <p>Every conversation transcribed and analyzed. Complete context passed to sales reps with lead scores and key insights.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M16 4H18A2 2 0 0 1 20 6V18A2 2 0 0 1 18 20H6A2 2 0 0 1 4 18V6A2 2 0 0 1 6 4H8" stroke="#2563EB" stroke-width="2"/>
+                            <rect x="8" y="2" width="8" height="4" rx="1" ry="1" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M9 14L11 16L15 12" stroke="#2563EB" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>CRM Integration</h3>
+                    <p>Seamless sync with HubSpot, Salesforce, Pipedrive. Qualified leads auto-create with full context, scores, and next steps.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="13" r="8" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M5 3L19 3" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M12 21V13" stroke="#2563EB" stroke-width="2"/>
+                            <path d="M18 17L12 13L6 17" stroke="#2563EB" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Instant Calendar Booking</h3>
+                    <p>Hot leads (80+ score) automatically offered calendar slots. AI books meetings with your sales team in real-time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Simple, Transparent Pricing</h2>
+                <p>Choose the plan that scales with your lead volume. No hidden fees, cancel anytime.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">149</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>Perfect for small teams</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✅ 200 qualified calls/month</li>
+                        <li>✅ BANT qualification framework</li>
+                        <li>✅ CRM integration (HubSpot, Salesforce)</li>
+                        <li>✅ Call transcripts & scoring</li>
+                        <li>✅ Email support</li>
+                    </ul>
+                    <button class="btn btn-secondary pricing-btn" data-plan="starter">Start Free Trial</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Growth</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">349</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>For growing sales teams</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✅ 1,000 qualified calls/month</li>
+                        <li>✅ Advanced BANT + custom scoring</li>
+                        <li>✅ Priority CRM integrations</li>
+                        <li>✅ Real-time analytics dashboard</li>
+                        <li>✅ Calendar booking automation</li>
+                        <li>✅ Phone & email support</li>
+                    </ul>
+                    <button class="btn btn-primary pricing-btn" data-plan="growth">Start Free Trial</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">799</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>For high-volume teams</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✅ Unlimited qualified calls</li>
+                        <li>✅ Custom qualification frameworks</li>
+                        <li>✅ White-label AI agent</li>
+                        <li>✅ Advanced reporting & insights</li>
+                        <li>✅ Dedicated success manager</li>
+                        <li>✅ Priority phone support</li>
+                    </ul>
+                    <button class="btn btn-secondary pricing-btn" data-plan="enterprise">Contact Sales</button>
+                </div>
+            </div>
+            <div class="pricing-footer">
+                <p>All plans include a 14-day free trial. No credit card required to start.</p>
+                <div class="money-back">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 22C17.5 22 22 17.5 22 12S17.5 2 12 2S2 6.5 2 12S6.5 22 12 22Z" stroke="#10B981" stroke-width="2"/>
+                        <path d="M9 12L11 14L15 10" stroke="#10B981" stroke-width="2"/>
+                    </svg>
+                    30-day money-back guarantee
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Capture Form Modal -->
+    <div class="modal-overlay" id="leadCaptureModal" onclick="closeLeadCapture(event)">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Get Your Custom Demo Call</h3>
+                <p>Our AI will call you back within 30 seconds to demonstrate live qualification</p>
+                <button class="modal-close" onclick="closeLeadCapture()">×</button>
+            </div>
+            
+            <form class="lead-capture-form" onsubmit="submitLeadCapture(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="company">Company *</label>
+                    <input type="text" id="company" name="company" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="title">Job Title *</label>
+                    <input type="text" id="title" name="title" placeholder="e.g., VP Sales, Sales Manager" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Business Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="teamSize">Sales Team Size</label>
+                    <select id="teamSize" name="teamSize">
+                        <option value="">Select team size</option>
+                        <option value="1-5">1-5 people</option>
+                        <option value="6-20">6-20 people</option>
+                        <option value="21-50">21-50 people</option>
+                        <option value="51+">51+ people</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="callTiming">Preferred Call Time</label>
+                    <select id="callTiming" name="callTiming">
+                        <option value="immediate">Right now (within 30 seconds)</option>
+                        <option value="5min">In 5 minutes</option>
+                        <option value="15min">In 15 minutes</option>
+                        <option value="scheduled">Schedule for later</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" required>
+                        I agree to receive a demo call from VoiceQualify AI and understand this call may be recorded for quality purposes.
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-full">
+                    🚀 Trigger Demo Call Now
+                </button>
+                
+                <p class="form-disclaimer">
+                    Our AI will call the number you provide and demonstrate the qualification process. 
+                    You'll experience exactly what your prospects will.
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Sales Teams Are Saying</h2>
+                <p>Real results from companies using VoiceQualify AI</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"VoiceQualify's AI handles 80% of our inbound qualification. Our SDRs now focus only on hot leads scoring 80+. Conversion rates up 3x in just 2 months."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <div class="author-name">Sarah Chen</div>
+                            <div class="author-title">VP Sales, TechFlow Solutions</div>
+                        </div>
+                        <div class="company-logo">🏢</div>
+                    </div>
+                    <div class="testimonial-metrics">
+                        <span class="metric">+3x conversion</span>
+                        <span class="metric">80% automation</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The BANT qualification is incredibly consistent. No more junior SDRs missing budget questions or authority checks. Every qualified lead comes with complete context."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <div class="author-name">Mike Rodriguez</div>
+                            <div class="author-title">Head of Sales, CloudScale Inc</div>
+                        </div>
+                        <div class="company-logo">☁️</div>
+                    </div>
+                    <div class="testimonial-metrics">
+                        <span class="metric">93% accuracy</span>
+                        <span class="metric">24/7 coverage</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"We were losing 60% of after-hours leads. Now the AI catches them all, qualifies immediately, and books meetings for the next day. Game changer for global prospects."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <div class="author-name">Jennifer Park</div>
+                            <div class="author-title">Sales Director, GlobalTech</div>
+                        </div>
+                        <div class="company-logo">🌐</div>
+                    </div>
+                    <div class="testimonial-metrics">
+                        <span class="metric">0% missed leads</span>
+                        <span class="metric">Global coverage</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about VoiceQualify AI</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How quickly can prospects tell it's an AI agent?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Most prospects engage for the full 3-5 minute conversation without realizing it's AI. Our voice technology uses advanced neural networks trained on thousands of sales conversations. We're transparent when asked directly, but the natural flow keeps prospects focused on answering qualification questions rather than testing the technology.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What happens to unqualified leads? Are they lost forever?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Not at all! Unqualified leads are tagged in your CRM with their specific disqualification reason (no budget, wrong timeline, etc.). They automatically enter nurture campaigns and can be re-qualified as their situation changes. Many "cold" leads become "hot" 6-12 months later.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How does the BANT scoring compare to human SDRs?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our AI achieves 93% qualification accuracy vs. 67% for junior SDRs and 89% for senior reps. The AI never forgets to ask budget questions, consistently probes for authority, and doesn't get tired on the 50th call of the day. It also removes human bias and emotions from the qualification process.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can the AI handle objections and complex questions?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! The AI is trained on hundreds of common sales objections and can handle pricing questions, competition comparisons, and technical inquiries. For complex scenarios beyond its training, it seamlessly transfers to a human rep with full conversation context. Transfer rate is typically under 8%.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What CRM systems do you integrate with?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We integrate natively with HubSpot, Salesforce, Pipedrive, and 50+ other CRMs. Every qualified call creates or updates a lead record with the full transcript, BANT scores, identified pain points, and recommended next steps. Setup takes under 15 minutes via Zapier or direct API.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is there a setup fee or long-term contract required?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No setup fees and no long-term contracts. Start with our 14-day free trial (no credit card required), then pay monthly. Cancel anytime with 30 days notice. Most customers see positive ROI within the first month, but we don't lock you into anything.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Ready to Qualify Every Lead?</h2>
+                    <p>Join 500+ sales teams using VoiceQualify AI to automate lead qualification and focus on closing deals.</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">📧</div>
+                            <div>
+                                <div class="method-label">Email us</div>
+                                <a href="mailto:hello@voicequalify.ai">hello@voicequalify.ai</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">📞</div>
+                            <div>
+                                <div class="method-label">Call for demo</div>
+                                <a href="tel:+1-555-QUALIFY">+1-555-QUALIFY</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">💬</div>
+                            <div>
+                                <div class="method-label">Live chat</div>
+                                <span>Available 9AM-6PM EST</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <div class="cta-card">
+                        <h3>Start Your Free Trial</h3>
+                        <p>14 days free, no credit card required</p>
+                        <button class="btn btn-primary btn-large" onclick="showLeadCapture()">
+                            Get Started Now
+                        </button>
+                        <div class="trust-signals">
+                            <span>✅ Setup in 15 minutes</span>
+                            <span>✅ 30-day money back</span>
+                            <span>✅ Cancel anytime</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand-logo">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M8 24V8L24 16L8 24Z" fill="#2563EB"/>
+                            <circle cx="16" cy="16" r="14" stroke="#2563EB" stroke-width="2" fill="none"/>
+                        </svg>
+                        <span>VoiceQualify AI</span>
+                    </div>
+                    <p>AI-powered lead qualification that never misses a prospect.</p>
+                    <!-- Prominent Footer Phone -->
+                    <a href="tel:+1-555-QUALIFY" class="footer-phone">
+                        📞 Call Now: +1-555-QUALIFY
+                    </a>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#demo">Live Demo</a>
+                        <a href="#pricing">Pricing</a>
+                        <a href="/integrations">Integrations</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Company</h4>
+                        <a href="/about">About Us</a>
+                        <a href="/careers">Careers</a>
+                        <a href="/blog">Blog</a>
+                        <a href="/press">Press Kit</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Support</h4>
+                        <a href="/help">Help Center</a>
+                        <a href="/api-docs">API Docs</a>
+                        <a href="/status">System Status</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VoiceQualify AI. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="/privacy">Privacy Policy</a>
+                    <a href="/terms">Terms of Service</a>
+                    <a href="/security">Security</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
